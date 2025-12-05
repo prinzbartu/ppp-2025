@@ -1,0 +1,17 @@
+{
+  "text_feature_name": "text",
+  "numeric_features": [],
+  "tfidf_params": {
+    "stop_words": "english",
+    "strip_accents": "unicode",
+    "max_features": 20000,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "chunk_size": 1000,
+  "use_grid_search": true,
+  "sample_frac": 0.0,
+  "remove_urls": true
+}
