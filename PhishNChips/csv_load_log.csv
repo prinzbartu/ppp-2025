@@ -1,9 +1,0 @@
-file,status,encoding,rows
-CEAS_08.csv,ok,utf-8,39153
-Enron.csv,ok,utf-8,31326
-Ling.csv,ok,utf-8,2859
-Nazario.csv,ok,utf-8,1563
-Nigerian_Fraud.csv,ok,utf-8,3332
-PhishingEmailData.csv,ok,cp1252,189
-SpamAssasin.csv,ok,utf-8,7863
-spamResults.csv,ok,utf-8,747
